@@ -224,3 +224,10 @@ cannot locate symbol "OrtGetApiBase"
 个人项目，供学习与交流使用
 
 </div>
+
+
+## ☕ 支持一下 / Donate
+
+如果这个项目对你有帮助，欢迎请我喝杯咖啡 ☕
+
+- **Wise**: https://wise.com/pay/me/augustinec105
